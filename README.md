@@ -62,7 +62,7 @@ power coupled to thecollinear to that in the main arm, in dB. This value is arou
 
 **F.	Observation: 
 **Isolation measurement** 
-![WhatsApp Image 2025-11-11 at 15 33 46_de21de21](https://github.com/user-attachments/assets/49f61d8b-bd2e-448b-859c-eec5222ad128)
+![WhatsApp Image 2025-11-11 at 15 36 32_ee89b3ab](https://github.com/user-attachments/assets/9f88fdcb-a07e-4305-a932-919f30c2711d)
 
 
 **Measurement of power division** 
